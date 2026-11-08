@@ -42,3 +42,4 @@ Edit the source documents in the main repository; do not edit generated Wiki pag
 - [ADR-0012: Documentation and AI workflow](ADR-0012-documentation-ai-workflow)
 - [ADR-0013: Slot swap and 50-percent sector reserve](ADR-0013-slot-swap-and-sector-reserve)
 - [ADR-0014: MCUboot integration, phase 1 (NXP reference layout)](ADR-0014-mcuboot-phase1-nxp-layout)
+- [ADR-0015: Logging service and persistent log region](ADR-0015-logging-and-persistent-log-region)
