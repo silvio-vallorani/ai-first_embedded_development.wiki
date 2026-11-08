@@ -41,3 +41,4 @@ Edit the source documents in the main repository; do not edit generated Wiki pag
 - [ADR-0011: Security, CRA and SBOM](ADR-0011-security-cra-sbom)
 - [ADR-0012: Documentation and AI workflow](ADR-0012-documentation-ai-workflow)
 - [ADR-0013: Slot swap and 50-percent sector reserve](ADR-0013-slot-swap-and-sector-reserve)
+- [ADR-0014: MCUboot integration, phase 1 (NXP reference layout)](ADR-0014-mcuboot-phase1-nxp-layout)
