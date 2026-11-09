@@ -53,6 +53,10 @@ See [MCUXpresso SDK setup](Build-System-MCUXpresso-SDK) for prerequisites, toolc
 
 See [Architecture](System-Architecture), [Memory map](Memory-Architecture), [Boot flow](Boot-and-Recovery), [Firmware update](Firmware-Update), and [Unit testing](Testing-and-Validation).
 
+## Security and compliance
+
+The project is not yet CRA compliant; the gap analysis and the plan are in [CRA gap analysis](CRA-GAP-ANALYSIS). Every RT1189 CI build produces an SPDX SBOM and a vulnerability report (`rt1180-sbom` artifact). Report vulnerabilities as described in [SECURITY.md](SECURITY.md). Licensed under [BSD-3-Clause](LICENSE); NXP SDK components keep their own licenses.
+
 ## Decision records
 
 Architectural decisions are maintained in `docs/architecture/decisions/`. An accepted ADR records a design decision, not proof of hardware validation.
