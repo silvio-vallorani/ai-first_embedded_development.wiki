@@ -24,7 +24,7 @@ Edit the source documents in the main repository; do not edit generated Wiki pag
 
 ## Examples
 
-- [Dual-core LED toggle (AM254-5 / MIMXRT1180-EVK, MIMXRT1189)](Example-Dual-Core-LED-Toggle)
+- [Dual-core LED toggle (AM254-4 / MIMXRT1180-EVK, MIMXRT1189)](Example-Dual-Core-LED-Toggle)
 
 ## Architecture Decision Records
 
@@ -44,3 +44,4 @@ Edit the source documents in the main repository; do not edit generated Wiki pag
 - [ADR-0014: MCUboot integration, phase 1 (NXP reference layout)](ADR-0014-mcuboot-phase1-nxp-layout)
 - [ADR-0015: Logging service and persistent log region](ADR-0015-logging-and-persistent-log-region)
 - [ADR-0016: Security architecture, phase 2 (layout, TrustZone, encryption, keys, debug)](ADR-0016-security-architecture-phase2)
+- [ADR-0017: SEGGER J-Link as the reference SWD probe](ADR-0017-reference-debug-probe-jlink)
