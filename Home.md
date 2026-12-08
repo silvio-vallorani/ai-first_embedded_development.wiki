@@ -24,7 +24,7 @@ Edit the source documents in the main repository; do not edit generated Wiki pag
 
 ## Examples
 
-- [Dual-core LED toggle (AM254-4 / MIMXRT1180-EVK, MIMXRT1189)](Example-Dual-Core-LED-Toggle)
+- [Dual-core LED toggle (AIF254-4 / MIMXRT1180-EVK, MIMXRT1189)](Example-Dual-Core-LED-Toggle)
 
 ## Architecture Decision Records
 
